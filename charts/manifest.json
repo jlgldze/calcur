@@ -1,7 +1,7 @@
 {
-  "published_date": "2026-12-09",
-  "data_updated_at": "2026-12-09T18:36:44+08:00",
-  "target_trading_day": "2026-12-09",
+  "published_date": "2026-12-10",
+  "data_updated_at": "2026-12-10T18:40:03+08:00",
+  "target_trading_day": "2026-12-10",
   "update_mode": "交易日18:30启动数据更新，校验后发布",
   "schedule": {
     "timezone": "Asia/Shanghai",
@@ -9,12 +9,12 @@
     "calendar": "SSE/SZSE trading days",
     "publication": "after data and validation complete"
   },
-  "validation_sha256": "f5fa1ae544c4189fcc19dbbac20e8ac3c06a3be70005836053f6a7a3d6cb4ef0",
+  "validation_sha256": "69dec1c377fb438aa19ecde8b4afec4622d96725b2b4bd312ac01c36a0dc8faa",
   "groups": [
     {
       "id": "etf-b",
       "title": "14只ETF · B策略趋势",
-      "data_through": "2026-12-09",
+      "data_through": "2026-12-10",
       "securities": [
         {
           "code": "512480.SH",
@@ -73,12 +73,12 @@
           "name": "养殖ETF国泰"
         }
       ],
-      "image": "assets/etf14-b-20261209-a5cd6660.png"
+      "image": "assets/etf14-b-20261210-5bb95ac8.png"
     },
     {
       "id": "housing-b",
       "title": "9只保障房REIT · B策略趋势",
-      "data_through": "2026-12-09",
+      "data_through": "2026-12-10",
       "securities": [
         {
           "code": "180501.SZ",
@@ -117,12 +117,12 @@
           "name": "北京昌保租赁住房"
         }
       ],
-      "image": "assets/housing9-b-20261209-7509815a.png"
+      "image": "assets/housing9-b-20261210-1f91d4b0.png"
     },
     {
       "id": "housing-spread",
       "title": "保障房REIT · 利差趋势",
-      "data_through": "2026-12-09",
+      "data_through": "2026-12-10",
       "securities": [
         {
           "code": "508068.SH",
@@ -130,7 +130,7 @@
           "price_basis": "hfq",
           "treasury_years": 10,
           "rolling_sessions": 120,
-          "image": "assets/spread-508068-sh-20261209-e43a2bbf.png"
+          "image": "assets/spread-508068-sh-20261210-3287be48.png"
         },
         {
           "code": "180501.SZ",
@@ -138,7 +138,7 @@
           "price_basis": "hfq",
           "treasury_years": 10,
           "rolling_sessions": 120,
-          "image": "assets/spread-180501-sz-20261209-290e66f6.png"
+          "image": "assets/spread-180501-sz-20261210-ff6c5dd6.png"
         },
         {
           "code": "508077.SH",
@@ -146,7 +146,7 @@
           "price_basis": "hfq",
           "treasury_years": 10,
           "rolling_sessions": 60,
-          "image": "assets/spread-508077-sh-20261209-846e1f02.png"
+          "image": "assets/spread-508077-sh-20261210-cb0197db.png"
         },
         {
           "code": "180502.SZ",
@@ -154,7 +154,7 @@
           "price_basis": "raw",
           "treasury_years": 30,
           "rolling_sessions": 90,
-          "image": "assets/spread-180502-sz-20261209-56b6d544.png"
+          "image": "assets/spread-180502-sz-20261210-f8f9fe42.png"
         },
         {
           "code": "508058.SH",
@@ -162,7 +162,7 @@
           "price_basis": "hfq",
           "treasury_years": 10,
           "rolling_sessions": 60,
-          "image": "assets/spread-508058-sh-20261209-89e463e0.png"
+          "image": "assets/spread-508058-sh-20261210-6ac995cf.png"
         },
         {
           "code": "508085.SH",
@@ -170,7 +170,7 @@
           "price_basis": "hfq",
           "treasury_years": 10,
           "rolling_sessions": 120,
-          "image": "assets/spread-508085-sh-20261209-4d916be5.png"
+          "image": "assets/spread-508085-sh-20261210-17ab5383.png"
         },
         {
           "code": "508031.SH",
@@ -178,56 +178,56 @@
           "price_basis": "hfq",
           "treasury_years": 10,
           "rolling_sessions": 120,
-          "image": "assets/spread-508031-sh-20261209-68c02268.png"
+          "image": "assets/spread-508031-sh-20261210-a52f5445.png"
         }
       ]
     }
   ],
   "files": [
     {
-      "path": "assets/etf14-b-20261209-a5cd6660.png",
-      "bytes": 2120872,
-      "sha256": "a5cd66605c25847ace0e5a233a90da5e712d7266965f2a335717eedee7817e78"
+      "path": "assets/etf14-b-20261210-5bb95ac8.png",
+      "bytes": 2108077,
+      "sha256": "5bb95ac8dc7b7a6e00dc3304a3b1cf1b72e7ecddbad3f3967fce92da8860f465"
     },
     {
-      "path": "assets/housing9-b-20261209-7509815a.png",
-      "bytes": 1471228,
-      "sha256": "7509815a86514036466f9e0f07ecdb9c90490f9d148dc0e4c5aa0e7fcad7303b"
+      "path": "assets/housing9-b-20261210-1f91d4b0.png",
+      "bytes": 1476357,
+      "sha256": "1f91d4b0a5c6a9ce48c9a1e056cf7613f4312b98e648f8500f8144b3a6f88704"
     },
     {
-      "path": "assets/spread-508068-sh-20261209-e43a2bbf.png",
-      "bytes": 549005,
-      "sha256": "e43a2bbf1b3e01461f10bc07f0604e3e4a0ef5a824853f30fd59aa2416157e20"
+      "path": "assets/spread-508068-sh-20261210-3287be48.png",
+      "bytes": 546950,
+      "sha256": "3287be488f2b7961ea3bb474765f2dd1a8a4048f6081d99b39e848ba5a73d8a1"
     },
     {
-      "path": "assets/spread-180501-sz-20261209-290e66f6.png",
-      "bytes": 529028,
-      "sha256": "290e66f6f08bca89c70e6db1864a5215261cc70d7020ed0028468b16316b60fb"
+      "path": "assets/spread-180501-sz-20261210-ff6c5dd6.png",
+      "bytes": 527416,
+      "sha256": "ff6c5dd665c7cd473351c7a570ffca243fa92dd11a7285a48fad109fcd2eb6be"
     },
     {
-      "path": "assets/spread-508077-sh-20261209-846e1f02.png",
-      "bytes": 506472,
-      "sha256": "846e1f025c13ae5de6d20c1d4de4a4d4682e3e96c41deb7af156eeadbe8cbf66"
+      "path": "assets/spread-508077-sh-20261210-cb0197db.png",
+      "bytes": 506532,
+      "sha256": "cb0197dbcaaa879003195e8b1c71930059e3d0a8a056cf6af83943516221ad22"
     },
     {
-      "path": "assets/spread-180502-sz-20261209-56b6d544.png",
-      "bytes": 502952,
-      "sha256": "56b6d5446f9bd23f9e69109c070667961dcd5ad316de841859f93b9e43c3ed9f"
+      "path": "assets/spread-180502-sz-20261210-f8f9fe42.png",
+      "bytes": 501931,
+      "sha256": "f8f9fe429384e128965d30777132a4c7f2768f2ad173b52ee25a195e064c1302"
     },
     {
-      "path": "assets/spread-508058-sh-20261209-89e463e0.png",
-      "bytes": 542182,
-      "sha256": "89e463e0f52d2578cc543b4f22236a2261efa300a8b3d2afdc0dcfd0c2f3e039"
+      "path": "assets/spread-508058-sh-20261210-6ac995cf.png",
+      "bytes": 540182,
+      "sha256": "6ac995cfe230c330242cd43841f2ca7cd0fddf2069eb7322179959435f231304"
     },
     {
-      "path": "assets/spread-508085-sh-20261209-4d916be5.png",
-      "bytes": 420155,
-      "sha256": "4d916be5d754c47bfb695e47302be3a25ed822f2dbd2e97a07497f41957e19db"
+      "path": "assets/spread-508085-sh-20261210-17ab5383.png",
+      "bytes": 419119,
+      "sha256": "17ab5383da968fb54d1c6a820a6d274c89ffb52db9a4a37d54bd3d2b13e0a119"
     },
     {
-      "path": "assets/spread-508031-sh-20261209-68c02268.png",
-      "bytes": 522000,
-      "sha256": "68c022686f6909a1036bf0044b6db55a7a3dfd6ab5ada9a1e51b2d3e45a918aa"
+      "path": "assets/spread-508031-sh-20261210-a52f5445.png",
+      "bytes": 519837,
+      "sha256": "a52f544512914c6243276f76518a713a89a2f3e087a67136ac123ac4d52df127"
     }
   ]
 }
